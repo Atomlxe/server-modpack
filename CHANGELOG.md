@@ -1,4 +1,13 @@
 <details open>
+<summary><b>1.0.4</b></summary>
+
+# Added:
+* Naturalist x Farmer's Delight Compat
+
+</details>
+
+
+<details open>
 <summary><b>1.0.3</b></summary>
 
 # Added:
