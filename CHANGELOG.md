@@ -1,4 +1,32 @@
 <details open>
+<summary><b>1.0.5</b></summary>
+
+# Added:
+* Paginated Advancements
+* Female Gender Mod
+* 3D Skin Layers
+* Glider
+
+# Updated:
+* Entity Texture Features
+* Cape Provider
+* Entity Culling
+* Fabric API
+* Mod Menu
+* OptiGUI
+* ImmersiveVFX
+* Create Fly: Blocks & Boogies
+* Create Fly: Crafts & Additions
+* Create Fly: Diesel Generators
+* Create Fly: Power Grid
+* Create Fly: Steam 'n' Rails
+
+# Removed:
+* No Chat Reports
+
+</details>
+
+<details>
 <summary><b>1.0.4</b></summary>
 
 # Added:
@@ -7,7 +35,7 @@
 </details>
 
 
-<details open>
+<details>
 <summary><b>1.0.3</b></summary>
 
 # Added:
