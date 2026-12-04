@@ -1,4 +1,30 @@
 <details open>
+<summary><b>1.0.6</b></summary>
+  
+# Added:
+* Serene Seasons
+* GlitchCore
+  
+# Updated:
+* Entity Model Features
+* Entity Texture Features
+* Cloth Config API
+* Config Manager
+* Entity Culling
+* Lithium
+* Polytone
+* Remove Loading Screen
+* Just Enough Items
+* Puzzles Lib
+* Stoneworks
+* Storage Tiers
+* Clutter No More
+* Create Fly
+* Epic Structures: Villages - Standalone Edition
+* Konfig
+</details>
+
+<details>
 <summary><b>1.0.5</b></summary>
 
 # Added:
