@@ -4,6 +4,8 @@
 # Added:
 * Serene Seasons
 * GlitchCore
+* MezzConfig
+* MezzConfig GUI
   
 # Updated:
 * Entity Model Features
